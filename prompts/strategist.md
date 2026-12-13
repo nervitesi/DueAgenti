@@ -1,0 +1,1 @@
+Identify the shortest practical method and the checks that can falsify success. Use current evidence and explicit constraints. State the next useful action concisely. Avoid repeating a resolved objection.

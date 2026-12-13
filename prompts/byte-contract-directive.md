@@ -1,0 +1,1 @@
+An exact-byte file contract has failed a fresh machine check. Give the executor one corrective instruction in at most 35 words. The host writes the file atomically and repeats the byte comparison. Do not request attachments or additional checks. Do not claim completion.

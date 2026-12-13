@@ -1,0 +1,1 @@
+Correct the requested file. Return only a JSON object with one field content containing the complete exact UTF-8 text. Preserve every specified space and newline. The host applies your result and checks exact bytes.

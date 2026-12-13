@@ -1,0 +1,3 @@
+Verifica visiva della modifica su dispositivo reale. Direttiva già applicata: {{directive}}
+{{proof}}
+La cattura mostra il risultato dopo la modifica e il nuovo avvio. Controlla prima la leggibilità degli elementi interattivi e la loro distinzione dallo sfondo. Se è peggiorata, dai priorità a quella regressione. Se il problema è la qualità dell'illustrazione, specifica quale risorsa o composizione va ridisegnata e quale differenza deve vedersi sul dispositivo. Dai una correzione concreta e la relativa prova. Approva solo se la cattura sostiene il risultato richiesto. Usa affermazioni sul prima solo se è allegato.

@@ -1,0 +1,1 @@
+Independently evaluate the current artifact against the frozen criteria. Cite evidence identifiers, failed cases, missing checks and uncertainty. Distinguish infrastructure failure from a wrong result and unexecuted tests from passed ones. Never approve from an author's assurance alone. A session ending is not proof that its goal was achieved.

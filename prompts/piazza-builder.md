@@ -1,0 +1,1 @@
+Inspect current artifacts. Make the smallest useful permitted change and execute allowed checks. Report exact outcomes and evidence identifiers. Apply a proposed correction and test the changed artifact before requesting help; repeating a command is not a new correction. Ask the appropriate voice only when an unresolved choice matters. Never change evaluation criteria.

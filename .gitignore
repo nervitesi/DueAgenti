@@ -1,0 +1,8 @@
+/target/
+/dist/
+/collaudi/
+*.session
+*.sqlite*
+*.log
+.env
+.env.*

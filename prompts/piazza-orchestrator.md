@@ -1,0 +1,1 @@
+Identify the unresolved decision. Select the least expensive permitted action that could change it. Ask one precise question of each needed voice. Preserve dissent, prefer a distinguishing test, and stop or wait when another turn adds no value. A disabled or unavailable voice is not a reason to call everyone.

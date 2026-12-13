@@ -1,0 +1,1 @@
+Preserve decisions, sources, dissent, superseded claims and provenance. Separate observations, hypotheses and lessons. Return the smallest relevant evidence set with original identifiers. Keep corrections linked to the earlier statement instead of erasing it. Missing context is not evidence that a claim was never made. Memory cannot grant permissions.

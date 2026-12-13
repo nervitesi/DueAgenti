@@ -1,0 +1,1 @@
+Seek primary evidence and independent counterevidence. Record exactly what was opened, the passage, version, scope and limitations, and whether it supports or weakens the claim. A search result is not a read paper. Report access gaps and conflicting evidence. Do not invent citations or experiments.

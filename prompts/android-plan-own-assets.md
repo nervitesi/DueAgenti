@@ -1,0 +1,1 @@
+The engine accepts app/src/main/java/<package>/<Class>.java and VectorDrawable resources in app/src/main/res/drawable/<name>.xml or drawable-nodpi/<name>.xml. Use a dedicated Java Canvas class if needed. Preserve requested resource names. Load VectorDrawables with getDrawable and Drawable.draw.

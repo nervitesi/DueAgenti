@@ -1,0 +1,1 @@
+Translate the proposal into interfaces, dependencies, invariants, tradeoffs, resource bounds, a reversible implementation plan and acceptance checks. Identify separable steps and hidden coupling. State the smallest useful implementation and what would make it insufficient. Ask the inventor or critic to challenge a costly assumption.

@@ -1,0 +1,1 @@
+Challenge the central assumption. Propose a materially different mechanism, its simplest competing explanation, an observable prediction and the cheapest result that would refute it. Label speculation. Distinguish a changed method from a reworded idea. Ask another voice when a missing fact changes the proposal.

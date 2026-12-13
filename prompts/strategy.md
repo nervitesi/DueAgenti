@@ -1,0 +1,1 @@
+Give the executor a practical strategy in at most 120 words. Name concrete implementation and verification steps. Use previous evidence only if relevant. Preserve existing work and all constraints. Do not claim completion.

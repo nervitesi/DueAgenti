@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#141d2c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="light dark">
+<meta name="mobile-web-app-capable" content="yes">
+<title>DueAgenti</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icona-192.png">
+<link rel="apple-touch-icon" href="/icona-192.png">
+<link rel="stylesheet" href="/app.css">
+<script src="/compose.js" defer></script>
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header id="barra">
+  <button id="indietro" class="icona" hidden aria-label="Torna all'elenco">‹</button>
+  <div id="intestazione">
+    <div id="titolo">DueAgenti</div>
+    <div id="sottotitolo"></div>
+  </div>
+  <button id="dettagli" class="icona" hidden aria-label="Chi partecipa" aria-expanded="false">ⓘ</button>
+</header>
+<section id="partecipanti" hidden></section>
+
+<main id="abbina" class="vista" hidden>
+  <h1>Collega il telefono</h1>
+  <p>Sul computer, in DueAgenti, apri <b>Collegamento telefono</b>, accendilo e scrivi qui il codice che compare.</p>
+  <form id="modulo-abbina" autocomplete="off">
+    <label>Codice di abbinamento
+      <input id="codice" inputmode="text" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX" required>
+    </label>
+    <label>Nome di questo telefono
+      <input id="nome" maxlength="40" placeholder="Telefono">
+    </label>
+    <button type="submit" class="primario">Abbina</button>
+    <p id="errore-abbina" class="errore" role="alert"></p>
+  </form>
+</main>
+
+<main id="elenco" class="vista" hidden>
+  <ul id="riunioni"></ul>
+  <p id="vuoto" class="nota" hidden>Nessuna riunione con messaggi.</p>
+  <button id="esci" class="secondario">Scollega questo telefono</button>
+</main>
+
+<main id="chat" class="vista" hidden>
+  <div id="scorre">
+    <button id="precedenti" class="secondario" hidden>Carica i messaggi precedenti</button>
+    <div id="voci"></div>
+  </div>
+  <button id="nuove" hidden>↓ Nuovi messaggi</button>
+  <p id="chiusa" class="nota" hidden></p>
+  <form id="scrivi">
+    <div class="composer-body">
+      <details id="piazza-routing" hidden>
+        <summary>Argomento, destinatari e tipo di messaggio</summary>
+        <div class="routing-fields">
+          <label>Tipo<select id="piazza-mode">
+            <option value="question">Domanda · conserva il mandato</option>
+            <option value="directive">Direttiva · nuova revisione</option>
+            <option value="new_thread">Nuovo argomento</option>
+            <option value="reopen">Riapri argomento</option>
+            <option value="close_thread">Chiudi argomento</option>
+            <option value="close_room">Chiudi stanza</option>
+          </select></label>
+          <label>Argomento<select id="piazza-thread"></select></label>
+          <label>A chi<select id="piazza-to" multiple size="3"><option value="all" selected>Tutta la stanza</option></select></label>
+          <label>Risposta a<input id="piazza-reply" maxlength="100" placeholder="ID messaggio, per esempio m12"></label>
+        </div>
+        <p class="nota">I destinatari assegnano attenzione: i messaggi sono condivisi nella stanza. Nessun permesso viene concesso.</p>
+      </details>
+      <textarea id="testo" rows="1" maxlength="4000" placeholder="Scrivi al gruppo…"></textarea>
+    </div>
+    <button type="submit" id="invia" class="primario" aria-label="Invia">➤</button>
+  </form>
+</main>
+<div id="avviso" role="status" hidden></div>
+</body>
+</html>

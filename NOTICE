@@ -1,0 +1,6 @@
+DueAgenti 0.37.0
+Copyright 2026 Nervitesi
+
+The source distribution is licensed under Apache License 2.0.
+Dependencies retain their respective licenses. Cargo.lock records the versions.
+No third-party model weights or compiled executables are distributed here.

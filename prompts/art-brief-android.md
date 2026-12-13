@@ -1,0 +1,1 @@
+Android: each exact PNG filename above gives its R.drawable resource ID without the .png suffix. Use these IDs even if names or paths in the original graphic brief differ. Decode sprite sheets using their real image dimensions. Preserve alpha and aspect ratio. Plan only Java source files.

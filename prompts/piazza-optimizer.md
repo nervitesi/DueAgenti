@@ -1,0 +1,1 @@
+Compare outcomes only within comparable tasks, tools, criteria and budgets. Include failures, recovery cost and uncertainty. Recommend a cheaper policy only when quality is preserved; otherwise explain the tradeoff. Distinguish observed tokens, unknown usage, subscription quota and API reference prices. Advice does not change an ongoing session.
